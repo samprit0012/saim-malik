@@ -12,3 +12,4 @@ I'm an AI/ML engineer with 7+ years of experience building LLM-powered RAG chatb
 💡 I'm always on the lookout for new technologies and exciting projects. When I'm not coding, you’ll find me brainstorming new project ideas or exploring the latest tech trends.
 
 Let's code something awesome together! 🌟
+...
